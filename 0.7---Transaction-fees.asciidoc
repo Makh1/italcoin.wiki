@@ -29,6 +29,7 @@ Example Transaction
    Output 2: 0.0005 ITAL to Address C
    
    Size: 200 bytes (Note: these are all made-up numbers just for an example)
+
 Now that we know where the coins are going, and the values of those, we can calculate the fee and change:
 
 1. The transaction gave us 0.9995 remaining Ital coins
