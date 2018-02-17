@@ -8,7 +8,7 @@ this is the wallet address. With this, people can send money to the wallet. It's
 
  this is how one accesses the wallet. With this, people can control the funds tied to that wallet's address. It's more like your PIN number, in that you should keep it 100% secret and secure.
 
-_Some wallets have other features, such as checking live exchange rates to your fiat currency of choice._ 
+Some wallets have other features, such as checking live exchange rates to your fiat currency of choice.
  
 > There are actually a wide range of different wallets to choose from which offer varying pros and cons.
 > Single-currency wallets have one drawback: they might only be able to interact with one blockchain.
