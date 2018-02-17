@@ -32,8 +32,8 @@ While italcoind is running, the -? or –-help arguments will print out a list o
 Options:
 
  -?                     This help message
- -conf=<file>           Specify configuration file (default: litecoin.conf)
- -pid=<file>            Specify pid file (default: litecoind.pid)
+ -conf=<file>           Specify configuration file (default: italcoin.conf)
+ -pid=<file>            Specify pid file (default: italcoind.pid)
  -gen                   Generate coins (default: 0)
  -datadir=<dir>         Specify data directory
  -dbcache=<n>           Set database cache size in megabytes (default: 25)
@@ -118,18 +118,18 @@ The configuration file is not automatically created; you can create it using you
 
 	
 ----
-Linux	$HOME/.litecoin/	                        /home/<username>/.litecoin/litecoin.conf
+Linux	$HOME/.italcoin/	                        /home/<username>/.italcoin/italcoin.conf
 ----
 
 
 ----
-Mac	$HOME/Library/Application Support/Litecoin/	/Users/<username>/Library/Application Support/Litecoin/litecoin.conf
+Mac	$HOME/Library/Application Support/italcoin/	/Users/<username>/Library/Application Support/italcoin/italcoin.conf
 ----
 
 
 ----
-Windows	%APPDATA%\Litecoin\	                      XP -- C:\Documents and Settings\<username>\Application Data\Litecoin\litecoin.conf
-                                                Vista, 7 -- C:\Users\<username>\AppData\Roaming\Litecoin\litecoin.conf
+Windows	%APPDATA%\italcoin\	                      XP -- C:\Documents and Settings\<username>\Application Data\italcoin\italcoin.conf
+                                                Vista, 7 -- C:\Users\<username>\AppData\Roaming\italcoin\italcoin.conf
 
 ----
                                           
