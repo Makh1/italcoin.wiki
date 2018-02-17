@@ -1,1 +1,1 @@
-footer[ital lion website](http://ital-lion.org)
+[ital lion website](http://ital-lion.org)
