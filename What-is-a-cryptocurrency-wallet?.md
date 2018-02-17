@@ -1,8 +1,11 @@
 A cryptocurrency wallet is a software program that stores private and public keys and interacts with various blockchain to enable users to send and receive digital currency and monitor their balance.
 
 🔑 Public key  
+
 this is the wallet address. With this, people can send money to the wallet. It's much like a bank account number, in that it can only be used to send money to an account.
+
 🔑 Private key 
+
  this is how one accesses the wallet. With this, people can control the funds tied to that wallet's address. It's more like your PIN number, in that you should keep it 100% secret and secure.
 
 Some wallets have other features, such as checking live exchange rates to your fiat currency of choice. 
