@@ -46,8 +46,8 @@ New Transaction with Change
    Input 1: 5 ITAL to Address A (60 bytes)
    Input 2: 5 ITAL to Address A (60 bytes)
    Output 1: 4 ITAL to Address B
-   Output 2: 0.0005 LTC to Address C
-   Output 3: 0.9975 LTC to Address A (CHANGE)
+   Output 2: 0.0005 ITAL to Address C
+   Output 3: 0.9975 ITAL to Address A (CHANGE)
 The remaining unspent coins (0.002) will become the miners fee, as they were not spent in the transaction.
 
 What do I do if I have change that is below 0.001 (current dust threshold)?
