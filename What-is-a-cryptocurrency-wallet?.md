@@ -1,4 +1,4 @@
-> > A cryptocurrency wallet is a software program that stores private and public keys and interacts with various blockchain to enable users to send and receive digital currency and monitor their balance.
+ > A cryptocurrency wallet is a software program that stores private and public keys and interacts with various blockchain to enable users to send and receive digital currency and monitor their balance.
 
 🔑 **Public key ** 
 
@@ -10,8 +10,8 @@ this is the wallet address. With this, people can send money to the wallet. It's
 
 _Some wallets have other features, such as checking live exchange rates to your fiat currency of choice._ 
  
-There are actually a wide range of different wallets to choose from which offer varying pros and cons.
-Single-currency wallets have one drawback: they might only be able to interact with one blockchain.
+> There are actually a wide range of different wallets to choose from which offer varying pros and cons.
+> Single-currency wallets have one drawback: they might only be able to interact with one blockchain.
 
 If you are a multi-currency lover, then it's more convenient for you to download a multi-wallet that can interact with multiple blockchains. We would suggest some multi-currency wallets that can be used.
 
